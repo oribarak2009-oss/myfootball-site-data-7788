@@ -922,6 +922,20 @@
         "round": 6
       },
       {
+        "id": "s28-l156-r6-2796-vs-3787",
+        "homeTeamId": "2796",
+        "awayTeamId": "3787",
+        "excludeFromLeagueTable": false,
+        "homeTeam": "הפועל פ\"ת",
+        "awayTeam": "בית\"ר י-ם",
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-05T10:00:00.000Z",
+        "hasTime": false,
+        "venue": null,
+        "round": 6
+      },
+      {
         "id": "s28-l156-r6-1538-vs-4848",
         "homeTeamId": "1538",
         "awayTeamId": "4848",
@@ -978,20 +992,6 @@
         "round": 6
       },
       {
-        "id": "s28-l156-r6-2796-vs-3787",
-        "homeTeamId": "2796",
-        "awayTeamId": "3787",
-        "excludeFromLeagueTable": false,
-        "homeTeam": "הפועל פ\"ת",
-        "awayTeam": "בית\"ר י-ם",
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-05T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 6
-      },
-      {
         "id": "s28-l156-r6-2228-vs-2398",
         "homeTeamId": "2398",
         "awayTeamId": "2228",
@@ -1000,9 +1000,9 @@
         "awayTeam": "הפועל ר\"ג",
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-05T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-05T17:00:00.000Z",
+        "hasTime": true,
+        "venue": "פתח תקוה מחנה יהודה",
         "round": 6
       },
       {

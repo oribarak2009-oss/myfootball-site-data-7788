@@ -1776,20 +1776,6 @@
         "round": 14
       },
       {
-        "id": "s28-l726-r15-3040-vs-4698",
-        "homeTeamId": "4698",
-        "awayTeamId": "3040",
-        "excludeFromLeagueTable": false,
-        "homeTeam": "בני יהודה",
-        "awayTeam": "בית\"ר טוברוק",
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-01T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 15
-      },
-      {
         "id": "s28-l726-r15-2303-vs-4020",
         "homeTeamId": "4020",
         "awayTeamId": "2303",
@@ -1843,6 +1829,20 @@
         "dateTime": "2026-12-01T15:00:00.000Z",
         "hasTime": true,
         "venue": "אבו גוש",
+        "round": 15
+      },
+      {
+        "id": "s28-l726-r15-3040-vs-4698",
+        "homeTeamId": "4698",
+        "awayTeamId": "3040",
+        "excludeFromLeagueTable": false,
+        "homeTeam": "בני יהודה",
+        "awayTeam": "בית\"ר טוברוק",
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-01T16:45:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב שכונת התקוה סינטטי 2",
         "round": 15
       },
       {

@@ -628,20 +628,6 @@
         "round": 5
       },
       {
-        "id": "s28-l154-r5-1168-vs-2471",
-        "homeTeamId": "2471",
-        "awayTeamId": "1168",
-        "homeTeam": "הפועל חיפה",
-        "awayTeam": "מ.חיפה מיכאל",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 5,
-        "dateTime": "2026-11-28T06:30:00.000Z",
-        "hasTime": true,
-        "venue": "קרית ים סינטטי",
-        "round": 5
-      },
-      {
         "id": "s28-l154-r5-2078-vs-5093",
         "homeTeamId": "2078",
         "awayTeamId": "5093",
@@ -653,6 +639,20 @@
         "dateTime": "2026-11-28T06:30:00.000Z",
         "hasTime": true,
         "venue": "חדרה מתחם אימונים סינטטי",
+        "round": 5
+      },
+      {
+        "id": "s28-l154-r5-1168-vs-2471",
+        "homeTeamId": "2471",
+        "awayTeamId": "1168",
+        "homeTeam": "הפועל חיפה",
+        "awayTeam": "מ.חיפה מיכאל",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 5,
+        "dateTime": "2026-11-28T06:30:00.000Z",
+        "hasTime": true,
+        "venue": "קרית ים סינטטי",
         "round": 5
       },
       {
@@ -738,36 +738,6 @@
         "hasTime": true,
         "venue": "תל אביב אוניברסיטת ת\"א",
         "round": 5
-      },
-      {
-        "id": "s28-l154-r6-1101-vs-3683",
-        "estimatedEndTime": "2026-12-04T10:05:00.000Z",
-        "homeTeamId": "3683",
-        "awayTeamId": "1101",
-        "homeTeam": "מ.ס עמק חפר",
-        "awayTeam": "מכבי עמק חפר",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-04T08:30:00.000Z",
-        "hasTime": true,
-        "venue": "חדרה בית אליעזר",
-        "round": 6
-      },
-      {
-        "id": "s28-l154-r6-5101-vs-6596",
-        "estimatedEndTime": "2026-12-04T12:05:00.000Z",
-        "homeTeamId": "5101",
-        "awayTeamId": "6596",
-        "homeTeam": "בית\"ר חיפה",
-        "awayTeam": "מ.ס קרית ים",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-04T10:30:00.000Z",
-        "hasTime": true,
-        "venue": "עתלית",
-        "round": 6
       },
       {
         "id": "s28-l154-r6-2043-vs-5462",
@@ -1566,11 +1536,11 @@
         "round": 10
       },
       {
-        "id": "s28-l154-r11-2498-vs-5093",
-        "homeTeamId": "2498",
-        "awayTeamId": "5093",
-        "homeTeam": "הפועל עכו",
-        "awayTeam": "קדימה צורן",
+        "id": "s28-l154-r11-1363-vs-2732",
+        "homeTeamId": "1363",
+        "awayTeamId": "2732",
+        "homeTeam": "מכבי הרצליה",
+        "awayTeam": "הוד השרון",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -1706,11 +1676,11 @@
         "round": 11
       },
       {
-        "id": "s28-l154-r11-1363-vs-2732",
-        "homeTeamId": "1363",
-        "awayTeamId": "2732",
-        "homeTeam": "מכבי הרצליה",
-        "awayTeam": "הוד השרון",
+        "id": "s28-l154-r11-2498-vs-5093",
+        "homeTeamId": "2498",
+        "awayTeamId": "5093",
+        "homeTeam": "הפועל עכו",
+        "awayTeam": "קדימה צורן",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -2798,11 +2768,11 @@
         "round": 18
       },
       {
-        "id": "s28-l154-r19-1280-vs-3677",
-        "homeTeamId": "1280",
-        "awayTeamId": "3677",
-        "homeTeam": "מכבי ת\"א צפון",
-        "awayTeam": "מכבי עתלית",
+        "id": "s28-l154-r19-1101-vs-4022",
+        "homeTeamId": "1101",
+        "awayTeamId": "4022",
+        "homeTeam": "מכבי עמק חפר",
+        "awayTeam": "נוה יוסף",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -2868,11 +2838,11 @@
         "round": 19
       },
       {
-        "id": "s28-l154-r19-1101-vs-4022",
-        "homeTeamId": "1101",
-        "awayTeamId": "4022",
-        "homeTeam": "מכבי עמק חפר",
-        "awayTeam": "נוה יוסף",
+        "id": "s28-l154-r19-1280-vs-3677",
+        "homeTeamId": "1280",
+        "awayTeamId": "3677",
+        "homeTeam": "מכבי ת\"א צפון",
+        "awayTeam": "מכבי עתלית",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,

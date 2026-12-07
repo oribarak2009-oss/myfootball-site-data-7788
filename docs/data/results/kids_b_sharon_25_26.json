@@ -824,21 +824,6 @@
         "round": 5
       },
       {
-        "id": "s28-l163-r6-1106-vs-1117",
-        "estimatedEndTime": "2026-12-07T17:05:00.000Z",
-        "homeTeamId": "1106",
-        "awayTeamId": "1117",
-        "homeTeam": "מכבי עמק חפר",
-        "awayTeam": "מ.חיפה אפרים",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-07T15:30:00.000Z",
-        "hasTime": true,
-        "venue": "בת חפר יישוב",
-        "round": 6
-      },
-      {
         "id": "s28-l163-r4-2096-vs-2568",
         "estimatedEndTime": "2026-12-08T11:35:00.000Z",
         "homeTeamId": "2568",
@@ -915,7 +900,7 @@
       },
       {
         "id": "s28-l163-r5-5058-vs-7460",
-        "estimatedEndTime": "2026-12-10T09:35:00.000Z",
+        "estimatedEndTime": "2026-12-10T09:40:00.000Z",
         "homeTeamId": "7460",
         "awayTeamId": "5058",
         "homeTeam": "קרית אתא",
@@ -923,7 +908,7 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-10T08:00:00.000Z",
+        "dateTime": "2026-12-10T08:05:00.000Z",
         "hasTime": true,
         "venue": "קרית אתא",
         "round": 5
@@ -942,20 +927,6 @@
         "hasTime": true,
         "venue": "מעגן מיכאל",
         "round": 6
-      },
-      {
-        "id": "s28-l163-r7-3684-vs-5664",
-        "homeTeamId": "3684",
-        "awayTeamId": "5664",
-        "homeTeam": "מ.ס עמק חפר",
-        "awayTeam": "הפועל חדרה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 7
       },
       {
         "id": "s28-l163-r7-5485-vs-6170",
@@ -1126,6 +1097,20 @@
         "round": 7
       },
       {
+        "id": "s28-l163-r7-3684-vs-5664",
+        "homeTeamId": "3684",
+        "awayTeamId": "5664",
+        "homeTeam": "מ.ס עמק חפר",
+        "awayTeam": "הפועל חדרה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T10:00:00.000Z",
+        "hasTime": false,
+        "venue": null,
+        "round": 7
+      },
+      {
         "id": "s28-l163-r6-2058-vs-5734",
         "estimatedEndTime": "2026-12-23T18:05:00.000Z",
         "homeTeamId": "5734",
@@ -1281,11 +1266,11 @@
         "round": 8
       },
       {
-        "id": "s28-l163-r8-1106-vs-3417",
-        "homeTeamId": "1106",
-        "awayTeamId": "3417",
-        "homeTeam": "מכבי עמק חפר",
-        "awayTeam": "מכבי כפ\"ס",
+        "id": "s28-l163-r8-1307-vs-3684",
+        "homeTeamId": "1307",
+        "awayTeamId": "3684",
+        "homeTeam": "מכבי הרצליה",
+        "awayTeam": "מ.ס עמק חפר",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -1309,11 +1294,11 @@
         "round": 8
       },
       {
-        "id": "s28-l163-r8-1307-vs-3684",
-        "homeTeamId": "1307",
-        "awayTeamId": "3684",
-        "homeTeam": "מכבי הרצליה",
-        "awayTeam": "מ.ס עמק חפר",
+        "id": "s28-l163-r8-1106-vs-3417",
+        "homeTeamId": "1106",
+        "awayTeamId": "3417",
+        "homeTeam": "מכבי עמק חפר",
+        "awayTeam": "מכבי כפ\"ס",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -3325,11 +3310,11 @@
         "round": 19
       },
       {
-        "id": "s28-l163-r20-1117-vs-3684",
-        "homeTeamId": "3684",
-        "awayTeamId": "1117",
-        "homeTeam": "מ.ס עמק חפר",
-        "awayTeam": "מ.חיפה אפרים",
+        "id": "s28-l163-r20-3547-vs-5485",
+        "homeTeamId": "5485",
+        "awayTeamId": "3547",
+        "homeTeam": "מכבי פ\"ת צפון",
+        "awayTeam": "מכבי צורן",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -3437,11 +3422,11 @@
         "round": 20
       },
       {
-        "id": "s28-l163-r20-3547-vs-5485",
-        "homeTeamId": "5485",
-        "awayTeamId": "3547",
-        "homeTeam": "מכבי פ\"ת צפון",
-        "awayTeam": "מכבי צורן",
+        "id": "s28-l163-r20-1117-vs-3684",
+        "homeTeamId": "3684",
+        "awayTeamId": "1117",
+        "homeTeam": "מ.ס עמק חפר",
+        "awayTeam": "מ.חיפה אפרים",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,

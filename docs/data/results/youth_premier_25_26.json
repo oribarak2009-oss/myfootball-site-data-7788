@@ -2017,6 +2017,7 @@
       },
       {
         "id": "s28-l101-r15-1144-vs-2429",
+        "estimatedEndTime": "2026-12-12T16:15:00.000Z",
         "homeTeamId": "2429",
         "awayTeamId": "1144",
         "homeTeam": "הפועל חדרה",
@@ -2024,9 +2025,9 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-12T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-12T14:30:00.000Z",
+        "hasTime": true,
+        "venue": "חדרה מתחם אימונים",
         "round": 15
       },
       {

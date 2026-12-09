@@ -572,20 +572,6 @@
         "round": 5
       },
       {
-        "id": "s28-l824-r5-1231-vs-1338",
-        "homeTeamId": "1338",
-        "awayTeamId": "1231",
-        "homeTeam": "מכבי ת\"א",
-        "awayTeam": "מכבי פ\"ת",
-        "excludeFromLeagueTable": false,
-        "homeScore": 0,
-        "awayScore": 2,
-        "dateTime": "2026-09-15T14:00:00.000Z",
-        "hasTime": true,
-        "venue": "תל אביב קרית שלום סינטטי",
-        "round": 5
-      },
-      {
         "id": "s28-l824-r5-1112-vs-2307",
         "homeTeamId": "1112",
         "awayTeamId": "2307",
@@ -597,6 +583,20 @@
         "dateTime": "2026-09-15T14:00:00.000Z",
         "hasTime": true,
         "venue": "נתניה שפירא",
+        "round": 5
+      },
+      {
+        "id": "s28-l824-r5-1231-vs-1338",
+        "homeTeamId": "1338",
+        "awayTeamId": "1231",
+        "homeTeam": "מכבי ת\"א",
+        "awayTeam": "מכבי פ\"ת",
+        "excludeFromLeagueTable": false,
+        "homeScore": 0,
+        "awayScore": 2,
+        "dateTime": "2026-09-15T14:00:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב קרית שלום סינטטי",
         "round": 5
       },
       {
@@ -698,20 +698,6 @@
         "round": 6
       },
       {
-        "id": "s28-l824-r6-1231-vs-2165",
-        "homeTeamId": "1231",
-        "awayTeamId": "2165",
-        "homeTeam": "מכבי פ\"ת",
-        "awayTeam": "הפועל פ\"ת",
-        "excludeFromLeagueTable": false,
-        "homeScore": 0,
-        "awayScore": 1,
-        "dateTime": "2026-09-19T14:30:00.000Z",
-        "hasTime": true,
-        "venue": "פתח תקוה מכבי סינטטי",
-        "round": 6
-      },
-      {
         "id": "s28-l824-r6-2181-vs-2231",
         "homeTeamId": "2181",
         "awayTeamId": "2231",
@@ -723,6 +709,20 @@
         "dateTime": "2026-09-19T14:30:00.000Z",
         "hasTime": true,
         "venue": "באר שבע וסרמיל 1",
+        "round": 6
+      },
+      {
+        "id": "s28-l824-r6-1231-vs-2165",
+        "homeTeamId": "1231",
+        "awayTeamId": "2165",
+        "homeTeam": "מכבי פ\"ת",
+        "awayTeam": "הפועל פ\"ת",
+        "excludeFromLeagueTable": false,
+        "homeScore": 0,
+        "awayScore": 1,
+        "dateTime": "2026-09-19T14:30:00.000Z",
+        "hasTime": true,
+        "venue": "פתח תקוה מכבי סינטטי",
         "round": 6
       },
       {
@@ -768,20 +768,6 @@
         "round": 6
       },
       {
-        "id": "s28-l824-r7-1112-vs-2204",
-        "homeTeamId": "1112",
-        "awayTeamId": "2204",
-        "homeTeam": "מכבי נתניה",
-        "awayTeam": "הפועל ת\"א",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 2,
-        "dateTime": "2026-09-29T06:00:00.000Z",
-        "hasTime": true,
-        "venue": "נתניה שפירא",
-        "round": 7
-      },
-      {
         "id": "s28-l824-r7-1231-vs-2305",
         "homeTeamId": "2305",
         "awayTeamId": "1231",
@@ -793,6 +779,20 @@
         "dateTime": "2026-09-29T06:00:00.000Z",
         "hasTime": true,
         "venue": "ראשון לציון סופרלנד מערבי סינטטי",
+        "round": 7
+      },
+      {
+        "id": "s28-l824-r7-1112-vs-2204",
+        "homeTeamId": "1112",
+        "awayTeamId": "2204",
+        "homeTeam": "מכבי נתניה",
+        "awayTeam": "הפועל ת\"א",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 2,
+        "dateTime": "2026-09-29T06:00:00.000Z",
+        "hasTime": true,
+        "venue": "נתניה שפירא",
         "round": 7
       },
       {
@@ -838,6 +838,20 @@
         "round": 7
       },
       {
+        "id": "s28-l824-r7-2169-vs-3031",
+        "homeTeamId": "2169",
+        "awayTeamId": "3031",
+        "homeTeam": "הפועל חיפה",
+        "awayTeam": "בית\"ר י-ם",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 3,
+        "dateTime": "2026-09-29T16:30:00.000Z",
+        "hasTime": true,
+        "venue": "קרית ים סינטטי",
+        "round": 7
+      },
+      {
         "id": "s28-l824-r7-1029-vs-2165",
         "homeTeamId": "2165",
         "awayTeamId": "1029",
@@ -863,20 +877,6 @@
         "dateTime": "2026-09-29T16:30:00.000Z",
         "hasTime": true,
         "venue": "הרצליה רן 1",
-        "round": 7
-      },
-      {
-        "id": "s28-l824-r7-2169-vs-3031",
-        "homeTeamId": "2169",
-        "awayTeamId": "3031",
-        "homeTeam": "הפועל חיפה",
-        "awayTeam": "בית\"ר י-ם",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 3,
-        "dateTime": "2026-09-29T16:30:00.000Z",
-        "hasTime": true,
-        "venue": "קרית ים סינטטי",
         "round": 7
       },
       {

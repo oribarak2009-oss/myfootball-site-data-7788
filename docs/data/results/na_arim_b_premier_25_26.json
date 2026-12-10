@@ -2028,11 +2028,11 @@
         "round": 16
       },
       {
-        "id": "s28-l773-r17-2724-vs-2727",
-        "homeTeamId": "2724",
-        "awayTeamId": "2727",
-        "homeTeam": "הפועל חדרה",
-        "awayTeam": "הפ' רמה\"ש",
+        "id": "s28-l773-r17-1432-vs-2845",
+        "homeTeamId": "1432",
+        "awayTeamId": "2845",
+        "homeTeam": "מכבי חיפה",
+        "awayTeam": "הפ' ראשל\"צ",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -2140,17 +2140,18 @@
         "round": 17
       },
       {
-        "id": "s28-l773-r17-1432-vs-2845",
-        "homeTeamId": "1432",
-        "awayTeamId": "2845",
-        "homeTeam": "מכבי חיפה",
-        "awayTeam": "הפ' ראשל\"צ",
+        "id": "s28-l773-r17-2724-vs-2727",
+        "estimatedEndTime": "2026-12-19T13:00:00.000Z",
+        "homeTeamId": "2724",
+        "awayTeamId": "2727",
+        "homeTeam": "הפועל חדרה",
+        "awayTeam": "הפ' רמה\"ש",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-19T11:30:00.000Z",
+        "hasTime": true,
+        "venue": "חדרה מתחם אימונים סינטטי",
         "round": 17
       },
       {

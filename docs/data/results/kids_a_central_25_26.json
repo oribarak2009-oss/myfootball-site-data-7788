@@ -236,20 +236,6 @@
         "round": 2
       },
       {
-        "id": "s28-l156-r2-5232-vs-6223",
-        "homeTeamId": "6223",
-        "awayTeamId": "5232",
-        "homeTeam": "הפועל י-ם",
-        "awayTeam": "נס ציונה",
-        "excludeFromLeagueTable": false,
-        "homeScore": 2,
-        "awayScore": 1,
-        "dateTime": "2026-10-28T17:00:00.000Z",
-        "hasTime": true,
-        "venue": "ירושלים עמק הארזים 1 סינטטי",
-        "round": 2
-      },
-      {
         "id": "s28-l156-r2-1538-vs-4682",
         "homeTeamId": "1538",
         "awayTeamId": "4682",
@@ -261,6 +247,20 @@
         "dateTime": "2026-10-28T17:00:00.000Z",
         "hasTime": true,
         "venue": "תל אביב קרית שלום סינטטי",
+        "round": 2
+      },
+      {
+        "id": "s28-l156-r2-5232-vs-6223",
+        "homeTeamId": "6223",
+        "awayTeamId": "5232",
+        "homeTeam": "הפועל י-ם",
+        "awayTeam": "נס ציונה",
+        "excludeFromLeagueTable": false,
+        "homeScore": 2,
+        "awayScore": 1,
+        "dateTime": "2026-10-28T17:00:00.000Z",
+        "hasTime": true,
+        "venue": "ירושלים עמק הארזים 1 סינטטי",
         "round": 2
       },
       {

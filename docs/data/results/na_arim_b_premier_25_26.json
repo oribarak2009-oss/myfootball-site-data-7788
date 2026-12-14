@@ -2112,20 +2112,6 @@
         "round": 17
       },
       {
-        "id": "s28-l773-r17-1607-vs-6655",
-        "homeTeamId": "6655",
-        "awayTeamId": "1607",
-        "homeTeam": "הפ' ירושלים",
-        "awayTeam": "מכבי ת\"א",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 17
-      },
-      {
         "id": "s28-l773-r17-1606-vs-2153",
         "homeTeamId": "1606",
         "awayTeamId": "2153",
@@ -2152,6 +2138,21 @@
         "dateTime": "2026-12-19T11:30:00.000Z",
         "hasTime": true,
         "venue": "חדרה מתחם אימונים סינטטי",
+        "round": 17
+      },
+      {
+        "id": "s28-l773-r17-1607-vs-6655",
+        "estimatedEndTime": "2026-12-19T13:15:00.000Z",
+        "homeTeamId": "6655",
+        "awayTeamId": "1607",
+        "homeTeam": "הפ' ירושלים",
+        "awayTeam": "מכבי ת\"א",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T11:45:00.000Z",
+        "hasTime": true,
+        "venue": "אבו גוש",
         "round": 17
       },
       {

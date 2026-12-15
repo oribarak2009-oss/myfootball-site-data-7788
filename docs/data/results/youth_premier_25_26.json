@@ -1902,20 +1902,6 @@
         "round": 16
       },
       {
-        "id": "s28-l101-r16-1131-vs-2489",
-        "homeTeamId": "2489",
-        "awayTeamId": "1131",
-        "homeTeam": "הפועל פ\"ת",
-        "awayTeam": "מכבי חיפה",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 4,
-        "dateTime": "2026-12-05T12:30:00.000Z",
-        "hasTime": true,
-        "venue": "בת ים אצטדיון טוטו",
-        "round": 16
-      },
-      {
         "id": "s28-l101-r16-1143-vs-2843",
         "homeTeamId": "1143",
         "awayTeamId": "2843",
@@ -1927,6 +1913,20 @@
         "dateTime": "2026-12-05T12:30:00.000Z",
         "hasTime": true,
         "venue": "בקה אל גרביה",
+        "round": 16
+      },
+      {
+        "id": "s28-l101-r16-1131-vs-2489",
+        "homeTeamId": "2489",
+        "awayTeamId": "1131",
+        "homeTeam": "הפועל פ\"ת",
+        "awayTeam": "מכבי חיפה",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 4,
+        "dateTime": "2026-12-05T12:30:00.000Z",
+        "hasTime": true,
+        "venue": "בת ים אצטדיון טוטו",
         "round": 16
       },
       {
@@ -2029,6 +2029,7 @@
       },
       {
         "id": "s28-l101-r17-1144-vs-1146",
+        "estimatedEndTime": "2026-12-19T11:45:00.000Z",
         "homeTeamId": "1146",
         "awayTeamId": "1144",
         "homeTeam": "מכבי פ\"ת",
@@ -2037,50 +2038,8 @@
         "homeScore": null,
         "awayScore": null,
         "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 17
-      },
-      {
-        "id": "s28-l101-r17-2381-vs-4692",
-        "homeTeamId": "4692",
-        "awayTeamId": "2381",
-        "homeTeam": "בני יהודה",
-        "awayTeam": "הפ' ראשל\"צ",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 17
-      },
-      {
-        "id": "s28-l101-r17-2479-vs-6222",
-        "homeTeamId": "6222",
-        "awayTeamId": "2479",
-        "homeTeam": "הפועל י-ם",
-        "awayTeam": "הפ' כפ\"ס",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 17
-      },
-      {
-        "id": "s28-l101-r17-2385-vs-3612",
-        "homeTeamId": "2385",
-        "awayTeamId": "3612",
-        "homeTeam": "הפועל ק\"ש",
-        "awayTeam": "בית\"ר י-ם",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "hasTime": true,
+        "venue": "לוד אצטדיון טוטו רגב",
         "round": 17
       },
       {
@@ -2143,6 +2102,21 @@
         "round": 17
       },
       {
+        "id": "s28-l101-r17-2385-vs-3612",
+        "estimatedEndTime": "2026-12-19T17:45:00.000Z",
+        "homeTeamId": "2385",
+        "awayTeamId": "3612",
+        "homeTeam": "הפועל ק\"ש",
+        "awayTeam": "בית\"ר י-ם",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T16:00:00.000Z",
+        "hasTime": true,
+        "venue": "קרית שמונה סינטטי חדש",
+        "round": 17
+      },
+      {
         "id": "s28-l101-r17-2429-vs-2489",
         "estimatedEndTime": "2026-12-19T17:45:00.000Z",
         "homeTeamId": "2429",
@@ -2155,6 +2129,36 @@
         "dateTime": "2026-12-19T16:00:00.000Z",
         "hasTime": true,
         "venue": "חדרה מתחם אימונים",
+        "round": 17
+      },
+      {
+        "id": "s28-l101-r17-2479-vs-6222",
+        "estimatedEndTime": "2026-12-19T19:15:00.000Z",
+        "homeTeamId": "6222",
+        "awayTeamId": "2479",
+        "homeTeam": "הפועל י-ם",
+        "awayTeam": "הפ' כפ\"ס",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T17:30:00.000Z",
+        "hasTime": true,
+        "venue": "ירושלים עמק הארזים 2",
+        "round": 17
+      },
+      {
+        "id": "s28-l101-r17-2381-vs-4692",
+        "estimatedEndTime": "2026-12-19T19:15:00.000Z",
+        "homeTeamId": "4692",
+        "awayTeamId": "2381",
+        "homeTeam": "בני יהודה",
+        "awayTeam": "הפ' ראשל\"צ",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T17:30:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב ספורטק דרום 1",
         "round": 17
       },
       {

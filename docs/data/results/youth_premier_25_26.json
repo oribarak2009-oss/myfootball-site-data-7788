@@ -2028,6 +2028,21 @@
         "round": 15
       },
       {
+        "id": "s28-l101-r17-1199-vs-2441",
+        "estimatedEndTime": "2026-12-19T10:15:00.000Z",
+        "homeTeamId": "2441",
+        "awayTeamId": "1199",
+        "homeTeam": "הפ' רעננה",
+        "awayTeam": "מ.ס. אשדוד",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T08:30:00.000Z",
+        "hasTime": true,
+        "venue": "רעננה",
+        "round": 17
+      },
+      {
         "id": "s28-l101-r17-1144-vs-1146",
         "estimatedEndTime": "2026-12-19T11:45:00.000Z",
         "homeTeamId": "1146",
@@ -2040,20 +2055,6 @@
         "dateTime": "2026-12-19T10:00:00.000Z",
         "hasTime": true,
         "venue": "לוד אצטדיון טוטו רגב",
-        "round": 17
-      },
-      {
-        "id": "s28-l101-r17-1199-vs-2441",
-        "homeTeamId": "2441",
-        "awayTeamId": "1199",
-        "homeTeam": "הפ' רעננה",
-        "awayTeam": "מ.ס. אשדוד",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
         "round": 17
       },
       {

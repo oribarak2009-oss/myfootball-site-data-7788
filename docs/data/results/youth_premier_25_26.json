@@ -2103,6 +2103,21 @@
         "round": 17
       },
       {
+        "id": "s28-l101-r17-2381-vs-4692",
+        "estimatedEndTime": "2026-12-19T16:45:00.000Z",
+        "homeTeamId": "4692",
+        "awayTeamId": "2381",
+        "homeTeam": "בני יהודה",
+        "awayTeam": "הפ' ראשל\"צ",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-19T15:00:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב ספורטק דרום 1",
+        "round": 17
+      },
+      {
         "id": "s28-l101-r17-2385-vs-3612",
         "estimatedEndTime": "2026-12-19T17:45:00.000Z",
         "homeTeamId": "2385",
@@ -2145,21 +2160,6 @@
         "dateTime": "2026-12-19T17:30:00.000Z",
         "hasTime": true,
         "venue": "ירושלים עמק הארזים 2",
-        "round": 17
-      },
-      {
-        "id": "s28-l101-r17-2381-vs-4692",
-        "estimatedEndTime": "2026-12-19T19:15:00.000Z",
-        "homeTeamId": "4692",
-        "awayTeamId": "2381",
-        "homeTeam": "בני יהודה",
-        "awayTeam": "הפ' ראשל\"צ",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T17:30:00.000Z",
-        "hasTime": true,
-        "venue": "תל אביב ספורטק דרום 1",
         "round": 17
       },
       {

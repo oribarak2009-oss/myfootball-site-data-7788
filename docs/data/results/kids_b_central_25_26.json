@@ -866,6 +866,21 @@
         "round": 6
       },
       {
+        "id": "s28-l165-r7-1515-vs-2254",
+        "estimatedEndTime": "2026-12-18T11:35:00.000Z",
+        "homeTeamId": "2254",
+        "awayTeamId": "1515",
+        "homeTeam": "הפועל ראשל\"צ",
+        "awayTeam": "מכבי ב\"ש",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-18T10:00:00.000Z",
+        "hasTime": true,
+        "venue": "ראשון לציון סופרלנד מערבי סינטטי",
+        "round": 7
+      },
+      {
         "id": "s28-l165-r7-4666-vs-6059",
         "estimatedEndTime": "2026-12-18T11:35:00.000Z",
         "homeTeamId": "4666",
@@ -893,6 +908,21 @@
         "dateTime": "2026-12-18T11:30:00.000Z",
         "hasTime": true,
         "venue": "נס ציונה אימונים סינטטי חדש",
+        "round": 7
+      },
+      {
+        "id": "s28-l165-r7-2866-vs-5541",
+        "estimatedEndTime": "2026-12-18T13:05:00.000Z",
+        "homeTeamId": "2866",
+        "awayTeamId": "5541",
+        "homeTeam": "הפועל רעננה",
+        "awayTeam": "עמישב פ\"ת",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-18T11:30:00.000Z",
+        "hasTime": true,
+        "venue": "רעננה פארק צפוני סינטטי",
         "round": 7
       },
       {
@@ -938,34 +968,6 @@
         "dateTime": "2026-12-19T07:00:00.000Z",
         "hasTime": true,
         "venue": "תל אביב וולפסון 2",
-        "round": 7
-      },
-      {
-        "id": "s28-l165-r7-1515-vs-2254",
-        "homeTeamId": "2254",
-        "awayTeamId": "1515",
-        "homeTeam": "הפועל ראשל\"צ",
-        "awayTeam": "מכבי ב\"ש",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 7
-      },
-      {
-        "id": "s28-l165-r7-2866-vs-5541",
-        "homeTeamId": "2866",
-        "awayTeamId": "5541",
-        "homeTeam": "הפועל רעננה",
-        "awayTeam": "עמישב פ\"ת",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-19T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
         "round": 7
       },
       {

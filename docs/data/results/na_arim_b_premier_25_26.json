@@ -2039,7 +2039,7 @@
         "awayScore": null,
         "dateTime": "2026-12-18T09:00:00.000Z",
         "hasTime": true,
-        "venue": "חיפה קצף תחתון",
+        "venue": "חיפה קצף סינטטי",
         "round": 17
       },
       {
@@ -2118,21 +2118,6 @@
         "round": 17
       },
       {
-        "id": "s28-l773-r17-1606-vs-2153",
-        "estimatedEndTime": "2026-12-20T15:30:00.000Z",
-        "homeTeamId": "1606",
-        "awayTeamId": "2153",
-        "homeTeam": "מכבי נתניה",
-        "awayTeam": "קרית שמונה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-20T14:00:00.000Z",
-        "hasTime": true,
-        "venue": "נתניה שפירא",
-        "round": 17
-      },
-      {
         "id": "s28-l773-r17-1052-vs-4425",
         "estimatedEndTime": "2026-12-20T17:30:00.000Z",
         "homeTeamId": "1052",
@@ -2145,6 +2130,21 @@
         "dateTime": "2026-12-20T16:00:00.000Z",
         "hasTime": true,
         "venue": "פתח תקוה מכבי סינטטי",
+        "round": 17
+      },
+      {
+        "id": "s28-l773-r17-1606-vs-2153",
+        "estimatedEndTime": "2026-12-20T17:30:00.000Z",
+        "homeTeamId": "1606",
+        "awayTeamId": "2153",
+        "homeTeam": "מכבי נתניה",
+        "awayTeam": "קרית שמונה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-20T16:00:00.000Z",
+        "hasTime": true,
+        "venue": "נתניה שפירא",
         "round": 17
       },
       {

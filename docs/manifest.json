@@ -1,4 +1,29 @@
 {
-  "fetched_at_utc": "2026-12-18T02:24:29.883793+00:00",
-  "updated": []
+  "fetched_at_utc": "2026-12-18T09:43:42.945364+00:00",
+  "updated": [
+    {
+      "key": "kids_b_sharon_25_26",
+      "type": "results"
+    },
+    {
+      "key": "kids_a_sharon_25_26",
+      "type": "results"
+    },
+    {
+      "key": "kids_a_sharon_25_26",
+      "type": "standings"
+    },
+    {
+      "key": "kids_c_central_25_26",
+      "type": "results"
+    },
+    {
+      "key": "kids_c_sharon_25_26",
+      "type": "results"
+    },
+    {
+      "key": "na_arim_b_premier_25_26",
+      "type": "results"
+    }
+  ]
 }

@@ -1067,20 +1067,6 @@
         "round": 8
       },
       {
-        "id": "s28-l661-r8-5745-vs-7035",
-        "homeTeamId": "7035",
-        "awayTeamId": "5745",
-        "homeTeam": "הפ' כפ\"ס מערב",
-        "awayTeam": "הפועל הרצליה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
         "id": "s28-l661-r8-4187-vs-6174",
         "homeTeamId": "4187",
         "awayTeamId": "6174",
@@ -1151,20 +1137,6 @@
         "round": 8
       },
       {
-        "id": "s28-l661-r8-2336-vs-7101",
-        "homeTeamId": "7101",
-        "awayTeamId": "2336",
-        "homeTeam": "טירת כרמל",
-        "awayTeam": "הפועל חיפה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
         "id": "s28-l661-r8-5130-vs-8097",
         "homeTeamId": "5130",
         "awayTeamId": "8097",
@@ -1190,6 +1162,36 @@
         "dateTime": "2026-12-26T10:00:00.000Z",
         "hasTime": false,
         "venue": null,
+        "round": 8
+      },
+      {
+        "id": "s28-l661-r8-2336-vs-7101",
+        "estimatedEndTime": "2026-12-26T17:30:00.000Z",
+        "homeTeamId": "7101",
+        "awayTeamId": "2336",
+        "homeTeam": "טירת כרמל",
+        "awayTeam": "הפועל חיפה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T16:00:00.000Z",
+        "hasTime": true,
+        "venue": "טירת כרמל",
+        "round": 8
+      },
+      {
+        "id": "s28-l661-r8-5745-vs-7035",
+        "estimatedEndTime": "2026-12-26T18:00:00.000Z",
+        "homeTeamId": "7035",
+        "awayTeamId": "5745",
+        "homeTeam": "הפ' כפ\"ס מערב",
+        "awayTeam": "הפועל הרצליה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T16:30:00.000Z",
+        "hasTime": true,
+        "venue": "כפר סבא אימונים תחתון (סינטטי)",
         "round": 8
       },
       {
@@ -1236,20 +1238,6 @@
         "hasTime": true,
         "venue": "קדימה",
         "round": 7
-      },
-      {
-        "id": "s28-l661-r9-1629-vs-7461",
-        "homeTeamId": "1629",
-        "awayTeamId": "7461",
-        "homeTeam": "מכבי חיפה גולדשנפלד",
-        "awayTeam": "קרית אתא",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2027-01-09T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 9
       },
       {
         "id": "s28-l661-r9-5167-vs-8555",
@@ -1336,11 +1324,11 @@
         "round": 9
       },
       {
-        "id": "s28-l661-r9-5130-vs-5200",
-        "homeTeamId": "5200",
-        "awayTeamId": "5130",
-        "homeTeam": "עליה כפ\"ס",
-        "awayTeam": "כפר יונה",
+        "id": "s28-l661-r9-7101-vs-8097",
+        "homeTeamId": "8097",
+        "awayTeamId": "7101",
+        "homeTeam": "בית\"ר חיפה2",
+        "awayTeam": "טירת כרמל",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -1350,11 +1338,11 @@
         "round": 9
       },
       {
-        "id": "s28-l661-r9-3679-vs-3685",
-        "homeTeamId": "3685",
-        "awayTeamId": "3679",
-        "homeTeam": "מ.ס עמק חפר דרום",
-        "awayTeam": "מכבי עתלית",
+        "id": "s28-l661-r9-5130-vs-5200",
+        "homeTeamId": "5200",
+        "awayTeamId": "5130",
+        "homeTeam": "עליה כפ\"ס",
+        "awayTeam": "כפר יונה",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -1378,11 +1366,11 @@
         "round": 9
       },
       {
-        "id": "s28-l661-r9-7101-vs-8097",
-        "homeTeamId": "8097",
-        "awayTeamId": "7101",
-        "homeTeam": "בית\"ר חיפה2",
-        "awayTeam": "טירת כרמל",
+        "id": "s28-l661-r9-3679-vs-3685",
+        "homeTeamId": "3685",
+        "awayTeamId": "3679",
+        "homeTeam": "מ.ס עמק חפר דרום",
+        "awayTeam": "מכבי עתלית",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
@@ -1397,6 +1385,20 @@
         "awayTeamId": "1107",
         "homeTeam": "הפועל חיפה",
         "awayTeam": "מכבי עמק חפר",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2027-01-09T10:00:00.000Z",
+        "hasTime": false,
+        "venue": null,
+        "round": 9
+      },
+      {
+        "id": "s28-l661-r9-1629-vs-7461",
+        "homeTeamId": "1629",
+        "awayTeamId": "7461",
+        "homeTeam": "מכבי חיפה גולדשנפלד",
+        "awayTeam": "קרית אתא",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,

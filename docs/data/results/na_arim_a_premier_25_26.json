@@ -2225,20 +2225,6 @@
         "round": 18
       },
       {
-        "id": "s28-l726-r18-1752-vs-2068",
-        "homeTeamId": "2068",
-        "awayTeamId": "1752",
-        "homeTeam": "הפועל ק\"ש",
-        "awayTeam": "מכבי נתניה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 18
-      },
-      {
         "id": "s28-l726-r18-1200-vs-6027",
         "homeTeamId": "1200",
         "awayTeamId": "6027",
@@ -2278,6 +2264,21 @@
         "dateTime": "2026-12-26T10:00:00.000Z",
         "hasTime": false,
         "venue": null,
+        "round": 18
+      },
+      {
+        "id": "s28-l726-r18-1752-vs-2068",
+        "estimatedEndTime": "2026-12-26T13:10:00.000Z",
+        "homeTeamId": "2068",
+        "awayTeamId": "1752",
+        "homeTeam": "הפועל ק\"ש",
+        "awayTeam": "מכבי נתניה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T11:30:00.000Z",
+        "hasTime": true,
+        "venue": "קרית שמונה סינטטי חדש",
         "round": 18
       },
       {

@@ -1,29 +1,45 @@
 {
-  "fetched_at_utc": "2026-12-21T09:08:39.499196+00:00",
+  "fetched_at_utc": "2026-12-21T19:04:27.886984+00:00",
   "updated": [
     {
       "key": "kids_b_sharon_25_26",
       "type": "results"
     },
     {
-      "key": "kids_b_central_25_26",
-      "type": "results"
+      "key": "kids_b_sharon_25_26",
+      "type": "standings"
     },
     {
       "key": "kids_a_sharon_25_26",
       "type": "results"
     },
     {
+      "key": "kids_a_sharon_25_26",
+      "type": "standings"
+    },
+    {
       "key": "kids_c_central_25_26",
       "type": "results"
+    },
+    {
+      "key": "kids_c_central_25_26",
+      "type": "standings"
     },
     {
       "key": "kids_c_sharon_25_26",
       "type": "results"
     },
     {
+      "key": "kids_c_sharon_25_26",
+      "type": "standings"
+    },
+    {
       "key": "na_arim_a_premier_25_26",
       "type": "results"
+    },
+    {
+      "key": "na_arim_a_premier_25_26",
+      "type": "standings"
     }
   ]
 }

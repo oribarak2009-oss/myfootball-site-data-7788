@@ -1121,34 +1121,6 @@
         "round": 8
       },
       {
-        "id": "s28-l163-r8-5485-vs-5664",
-        "homeTeamId": "5664",
-        "awayTeamId": "5485",
-        "homeTeam": "הפועל חדרה",
-        "awayTeam": "מכבי פ\"ת צפון",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
-        "id": "s28-l163-r8-1307-vs-3684",
-        "homeTeamId": "1307",
-        "awayTeamId": "3684",
-        "homeTeam": "מכבי הרצליה",
-        "awayTeam": "מ.ס עמק חפר",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
         "id": "s28-l163-r8-5450-vs-8611",
         "homeTeamId": "8611",
         "awayTeamId": "5450",
@@ -1177,20 +1149,6 @@
         "round": 8
       },
       {
-        "id": "s28-l163-r8-2161-vs-4186",
-        "homeTeamId": "4186",
-        "awayTeamId": "2161",
-        "homeTeam": "נהלל יזרעאל",
-        "awayTeam": "רמה\"ש דרום",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
         "id": "s28-l163-r8-3007-vs-5058",
         "homeTeamId": "5058",
         "awayTeamId": "3007",
@@ -1206,6 +1164,7 @@
       },
       {
         "id": "s28-l163-r8-2096-vs-6170",
+        "estimatedEndTime": "2026-12-26T11:35:00.000Z",
         "homeTeamId": "6170",
         "awayTeamId": "2096",
         "homeTeam": "מ.ס. קרית ים",
@@ -1214,8 +1173,8 @@
         "homeScore": null,
         "awayScore": null,
         "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "hasTime": true,
+        "venue": "קרית ים סינטטי",
         "round": 8
       },
       {
@@ -1247,7 +1206,23 @@
         "round": 8
       },
       {
+        "id": "s28-l163-r8-2161-vs-4186",
+        "estimatedEndTime": "2026-12-26T13:50:00.000Z",
+        "homeTeamId": "4186",
+        "awayTeamId": "2161",
+        "homeTeam": "נהלל יזרעאל",
+        "awayTeam": "רמה\"ש דרום",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T12:15:00.000Z",
+        "hasTime": true,
+        "venue": "נהלל",
+        "round": 8
+      },
+      {
         "id": "s28-l163-r8-2797-vs-6103",
+        "estimatedEndTime": "2026-12-26T14:35:00.000Z",
         "homeTeamId": "6103",
         "awayTeamId": "2797",
         "homeTeam": "נוה יוסף",
@@ -1255,9 +1230,39 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-26T13:00:00.000Z",
+        "hasTime": true,
+        "venue": "חיפה אגרטק (אתוס 1 לשעבר)",
+        "round": 8
+      },
+      {
+        "id": "s28-l163-r8-1307-vs-3684",
+        "estimatedEndTime": "2026-12-26T16:05:00.000Z",
+        "homeTeamId": "1307",
+        "awayTeamId": "3684",
+        "homeTeam": "מכבי הרצליה",
+        "awayTeam": "מ.ס עמק חפר",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T14:30:00.000Z",
+        "hasTime": true,
+        "venue": "הרצליה רן 1",
+        "round": 8
+      },
+      {
+        "id": "s28-l163-r8-5485-vs-5664",
+        "estimatedEndTime": "2026-12-26T18:05:00.000Z",
+        "homeTeamId": "5664",
+        "awayTeamId": "5485",
+        "homeTeam": "הפועל חדרה",
+        "awayTeam": "מכבי פ\"ת צפון",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T16:30:00.000Z",
+        "hasTime": true,
+        "venue": "חדרה בית אליעזר",
         "round": 8
       },
       {

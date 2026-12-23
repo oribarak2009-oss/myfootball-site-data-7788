@@ -964,20 +964,6 @@
         "round": 7
       },
       {
-        "id": "s28-l163-r7-1117-vs-3417",
-        "homeTeamId": "1117",
-        "awayTeamId": "3417",
-        "homeTeam": "מ.חיפה אפרים",
-        "awayTeam": "מכבי כפ\"ס",
-        "excludeFromLeagueTable": false,
-        "homeScore": 2,
-        "awayScore": 0,
-        "dateTime": "2026-12-19T09:00:00.000Z",
-        "hasTime": true,
-        "venue": "חיפה קצף סינטטי",
-        "round": 7
-      },
-      {
         "id": "s28-l163-r7-1033-vs-8611",
         "homeTeamId": "1033",
         "awayTeamId": "8611",
@@ -989,6 +975,20 @@
         "dateTime": "2026-12-19T09:00:00.000Z",
         "hasTime": true,
         "venue": "תל אביב קרית שלום סינטטי",
+        "round": 7
+      },
+      {
+        "id": "s28-l163-r7-1117-vs-3417",
+        "homeTeamId": "1117",
+        "awayTeamId": "3417",
+        "homeTeam": "מ.חיפה אפרים",
+        "awayTeam": "מכבי כפ\"ס",
+        "excludeFromLeagueTable": false,
+        "homeScore": 2,
+        "awayScore": 0,
+        "dateTime": "2026-12-19T09:00:00.000Z",
+        "hasTime": true,
+        "venue": "חיפה קצף סינטטי",
         "round": 7
       },
       {
@@ -1077,6 +1077,21 @@
         "round": 6
       },
       {
+        "id": "s28-l163-r8-3547-vs-5734",
+        "estimatedEndTime": "2026-12-25T13:25:00.000Z",
+        "homeTeamId": "5734",
+        "awayTeamId": "3547",
+        "homeTeam": "עירוני נשר",
+        "awayTeam": "מכבי צורן",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-25T11:50:00.000Z",
+        "hasTime": true,
+        "venue": "נשר אצטדיון",
+        "round": 8
+      },
+      {
         "id": "s28-l163-r8-2058-vs-7100",
         "estimatedEndTime": "2026-12-25T13:50:00.000Z",
         "homeTeamId": "7100",
@@ -1107,49 +1122,23 @@
         "round": 8
       },
       {
-        "id": "s28-l163-r8-3547-vs-5734",
-        "homeTeamId": "5734",
-        "awayTeamId": "3547",
-        "homeTeam": "עירוני נשר",
-        "awayTeam": "מכבי צורן",
+        "id": "s28-l163-r8-1117-vs-2883",
+        "estimatedEndTime": "2026-12-26T09:35:00.000Z",
+        "homeTeamId": "2883",
+        "awayTeamId": "1117",
+        "homeTeam": "הוד השרון",
+        "awayTeam": "מ.חיפה אפרים",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
-        "id": "s28-l163-r8-5450-vs-8611",
-        "homeTeamId": "8611",
-        "awayTeamId": "5450",
-        "homeTeam": "פרו סוקר",
-        "awayTeam": "בית\"ר חיפה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
-        "id": "s28-l163-r8-2568-vs-7460",
-        "homeTeamId": "2568",
-        "awayTeamId": "7460",
-        "homeTeam": "הפועל עכו",
-        "awayTeam": "קרית אתא",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-26T08:00:00.000Z",
+        "hasTime": true,
+        "venue": "הוד השרון גני צבי",
         "round": 8
       },
       {
         "id": "s28-l163-r8-3007-vs-5058",
+        "estimatedEndTime": "2026-12-26T09:35:00.000Z",
         "homeTeamId": "5058",
         "awayTeamId": "3007",
         "homeTeam": "חוף הכרמל",
@@ -1157,9 +1146,9 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-26T08:00:00.000Z",
+        "hasTime": true,
+        "venue": "מעגן מיכאל",
         "round": 8
       },
       {
@@ -1175,34 +1164,6 @@
         "dateTime": "2026-12-26T10:00:00.000Z",
         "hasTime": true,
         "venue": "קרית ים סינטטי",
-        "round": 8
-      },
-      {
-        "id": "s28-l163-r8-1117-vs-2883",
-        "homeTeamId": "2883",
-        "awayTeamId": "1117",
-        "homeTeam": "הוד השרון",
-        "awayTeam": "מ.חיפה אפרים",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 8
-      },
-      {
-        "id": "s28-l163-r8-1106-vs-3417",
-        "homeTeamId": "1106",
-        "awayTeamId": "3417",
-        "homeTeam": "מכבי עמק חפר",
-        "awayTeam": "מכבי כפ\"ס",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
         "round": 8
       },
       {
@@ -1251,6 +1212,21 @@
         "round": 8
       },
       {
+        "id": "s28-l163-r8-2568-vs-7460",
+        "estimatedEndTime": "2026-12-26T17:05:00.000Z",
+        "homeTeamId": "2568",
+        "awayTeamId": "7460",
+        "homeTeam": "הפועל עכו",
+        "awayTeam": "קרית אתא",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T15:30:00.000Z",
+        "hasTime": true,
+        "venue": "עכו הפועל עכו חדש",
+        "round": 8
+      },
+      {
         "id": "s28-l163-r8-5485-vs-5664",
         "estimatedEndTime": "2026-12-26T18:05:00.000Z",
         "homeTeamId": "5664",
@@ -1263,6 +1239,21 @@
         "dateTime": "2026-12-26T16:30:00.000Z",
         "hasTime": true,
         "venue": "חדרה בית אליעזר",
+        "round": 8
+      },
+      {
+        "id": "s28-l163-r8-5450-vs-8611",
+        "estimatedEndTime": "2026-12-26T18:05:00.000Z",
+        "homeTeamId": "8611",
+        "awayTeamId": "5450",
+        "homeTeam": "פרו סוקר",
+        "awayTeam": "בית\"ר חיפה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T16:30:00.000Z",
+        "hasTime": true,
+        "venue": "קדימה",
         "round": 8
       },
       {
@@ -1279,6 +1270,21 @@
         "hasTime": true,
         "venue": "קדימה",
         "round": 7
+      },
+      {
+        "id": "s28-l163-r8-1106-vs-3417",
+        "estimatedEndTime": "2026-12-28T18:45:00.000Z",
+        "homeTeamId": "1106",
+        "awayTeamId": "3417",
+        "homeTeam": "מכבי עמק חפר",
+        "awayTeam": "מכבי כפ\"ס",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-28T17:10:00.000Z",
+        "hasTime": true,
+        "venue": "קיבוץ גבעת חיים",
+        "round": 8
       },
       {
         "id": "s28-l163-r7-2058-vs-5058",

@@ -2214,20 +2214,6 @@
         "round": 18
       },
       {
-        "id": "s28-l101-r18-1143-vs-2429",
-        "homeTeamId": "1143",
-        "awayTeamId": "2429",
-        "homeTeam": "מכבי נתניה",
-        "awayTeam": "הפועל חדרה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 18
-      },
-      {
         "id": "s28-l101-r18-2367-vs-2381",
         "estimatedEndTime": "2026-12-26T12:00:00.000Z",
         "homeTeamId": "2381",
@@ -2270,6 +2256,21 @@
         "dateTime": "2026-12-26T10:25:00.000Z",
         "hasTime": true,
         "venue": "נס ציונה אצטדיון",
+        "round": 18
+      },
+      {
+        "id": "s28-l101-r18-1143-vs-2429",
+        "estimatedEndTime": "2026-12-26T12:45:00.000Z",
+        "homeTeamId": "1143",
+        "awayTeamId": "2429",
+        "homeTeam": "מכבי נתניה",
+        "awayTeam": "הפועל חדרה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T11:00:00.000Z",
+        "hasTime": true,
+        "venue": "נתניה בית מכבי נתניה",
         "round": 18
       },
       {

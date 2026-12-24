@@ -1094,21 +1094,6 @@
         "round": 8
       },
       {
-        "id": "s28-l156-r8-1538-vs-2228",
-        "estimatedEndTime": "2026-12-26T08:35:00.000Z",
-        "homeTeamId": "1538",
-        "awayTeamId": "2228",
-        "homeTeam": "מכבי ת\"א",
-        "awayTeam": "הפועל ר\"ג",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T07:00:00.000Z",
-        "hasTime": true,
-        "venue": "תל אביב קרית שלום סינטטי",
-        "round": 8
-      },
-      {
         "id": "s28-l156-r8-1124-vs-2878",
         "estimatedEndTime": "2026-12-26T08:35:00.000Z",
         "homeTeamId": "1124",
@@ -1136,6 +1121,21 @@
         "dateTime": "2026-12-26T09:00:00.000Z",
         "hasTime": true,
         "venue": "אבו גוש",
+        "round": 8
+      },
+      {
+        "id": "s28-l156-r8-1538-vs-2228",
+        "estimatedEndTime": "2026-12-26T12:05:00.000Z",
+        "homeTeamId": "1538",
+        "awayTeamId": "2228",
+        "homeTeam": "מכבי ת\"א",
+        "awayTeam": "הפועל ר\"ג",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T10:30:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב קרית שלום סינטטי",
         "round": 8
       },
       {

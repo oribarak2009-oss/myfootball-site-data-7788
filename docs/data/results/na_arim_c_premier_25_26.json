@@ -1902,6 +1902,21 @@
         "round": 15
       },
       {
+        "id": "s28-l824-r16-1029-vs-1338",
+        "estimatedEndTime": "2026-12-26T09:30:00.000Z",
+        "homeTeamId": "1338",
+        "awayTeamId": "1029",
+        "homeTeam": "מכבי ת\"א",
+        "awayTeam": "מכבי חיפה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T08:00:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב קרית שלום סינטטי",
+        "round": 16
+      },
+      {
         "id": "s28-l824-r16-1112-vs-2231",
         "estimatedEndTime": "2026-12-26T10:40:00.000Z",
         "homeTeamId": "1112",
@@ -1914,21 +1929,6 @@
         "dateTime": "2026-12-26T09:10:00.000Z",
         "hasTime": true,
         "venue": "נתניה אגמים מזרח",
-        "round": 16
-      },
-      {
-        "id": "s28-l824-r16-1029-vs-1338",
-        "estimatedEndTime": "2026-12-26T11:00:00.000Z",
-        "homeTeamId": "1338",
-        "awayTeamId": "1029",
-        "homeTeam": "מכבי ת\"א",
-        "awayTeam": "מכבי חיפה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T09:30:00.000Z",
-        "hasTime": true,
-        "venue": "תל אביב קרית שלום סינטטי",
         "round": 16
       },
       {
@@ -2023,7 +2023,7 @@
       },
       {
         "id": "s28-l824-r16-2307-vs-3031",
-        "estimatedEndTime": "2026-12-29T18:00:00.000Z",
+        "estimatedEndTime": "2026-12-30T17:30:00.000Z",
         "homeTeamId": "2307",
         "awayTeamId": "3031",
         "homeTeam": "הפועל רעננה",
@@ -2031,7 +2031,7 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-29T16:30:00.000Z",
+        "dateTime": "2026-12-30T16:00:00.000Z",
         "hasTime": true,
         "venue": "רעננה פארק צפוני סינטטי",
         "round": 16

@@ -1186,6 +1186,7 @@
       },
       {
         "id": "s28-l661-r8-5200-vs-7461",
+        "estimatedEndTime": "2026-12-29T17:30:00.000Z",
         "homeTeamId": "5200",
         "awayTeamId": "7461",
         "homeTeam": "עליה כפ\"ס",
@@ -1193,9 +1194,9 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2026-12-29T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2026-12-29T16:00:00.000Z",
+        "hasTime": true,
+        "venue": "כפר סבא עליה כ\"ס",
         "round": 8
       },
       {

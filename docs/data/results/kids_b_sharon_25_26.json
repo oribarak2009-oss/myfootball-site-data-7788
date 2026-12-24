@@ -1121,21 +1121,6 @@
         "round": 8
       },
       {
-        "id": "s28-l163-r8-1117-vs-2883",
-        "estimatedEndTime": "2026-12-26T09:35:00.000Z",
-        "homeTeamId": "2883",
-        "awayTeamId": "1117",
-        "homeTeam": "הוד השרון",
-        "awayTeam": "מ.חיפה אפרים",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T08:00:00.000Z",
-        "hasTime": true,
-        "venue": "הוד השרון גני צבי",
-        "round": 8
-      },
-      {
         "id": "s28-l163-r8-3007-vs-5058",
         "estimatedEndTime": "2026-12-26T09:35:00.000Z",
         "homeTeamId": "5058",
@@ -1151,6 +1136,21 @@
         "round": 8
       },
       {
+        "id": "s28-l163-r8-1117-vs-2883",
+        "estimatedEndTime": "2026-12-26T09:35:00.000Z",
+        "homeTeamId": "2883",
+        "awayTeamId": "1117",
+        "homeTeam": "הוד השרון",
+        "awayTeam": "מ.חיפה אפרים",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T08:00:00.000Z",
+        "hasTime": true,
+        "venue": "הוד השרון גני צבי",
+        "round": 8
+      },
+      {
         "id": "s28-l163-r8-2096-vs-6170",
         "estimatedEndTime": "2026-12-26T11:35:00.000Z",
         "homeTeamId": "6170",
@@ -1163,21 +1163,6 @@
         "dateTime": "2026-12-26T10:00:00.000Z",
         "hasTime": true,
         "venue": "קרית ים סינטטי",
-        "round": 8
-      },
-      {
-        "id": "s28-l163-r8-2161-vs-4186",
-        "estimatedEndTime": "2026-12-26T13:50:00.000Z",
-        "homeTeamId": "4186",
-        "awayTeamId": "2161",
-        "homeTeam": "נהלל יזרעאל",
-        "awayTeam": "רמה\"ש דרום",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T12:15:00.000Z",
-        "hasTime": true,
-        "venue": "נהלל",
         "round": 8
       },
       {
@@ -1283,6 +1268,21 @@
         "dateTime": "2026-12-28T17:10:00.000Z",
         "hasTime": true,
         "venue": "קיבוץ גבעת חיים",
+        "round": 8
+      },
+      {
+        "id": "s28-l163-r8-2161-vs-4186",
+        "estimatedEndTime": "2026-12-29T19:35:00.000Z",
+        "homeTeamId": "4186",
+        "awayTeamId": "2161",
+        "homeTeam": "נהלל יזרעאל",
+        "awayTeam": "רמה\"ש דרום",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-29T18:00:00.000Z",
+        "hasTime": true,
+        "venue": "נהלל",
         "round": 8
       },
       {

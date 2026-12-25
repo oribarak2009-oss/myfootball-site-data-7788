@@ -2229,21 +2229,6 @@
         "round": 18
       },
       {
-        "id": "s28-l101-r18-3612-vs-4692",
-        "estimatedEndTime": "2026-12-26T12:05:00.000Z",
-        "homeTeamId": "3612",
-        "awayTeamId": "4692",
-        "homeTeam": "בית\"ר י-ם",
-        "awayTeam": "בני יהודה",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2026-12-26T10:20:00.000Z",
-        "hasTime": true,
-        "venue": "ירושלים בית וגן 3",
-        "round": 18
-      },
-      {
         "id": "s28-l101-r18-1073-vs-1131",
         "estimatedEndTime": "2026-12-26T12:10:00.000Z",
         "homeTeamId": "1073",
@@ -2271,6 +2256,21 @@
         "dateTime": "2026-12-26T11:00:00.000Z",
         "hasTime": true,
         "venue": "נתניה בית מכבי נתניה",
+        "round": 18
+      },
+      {
+        "id": "s28-l101-r18-3612-vs-4692",
+        "estimatedEndTime": "2026-12-26T13:45:00.000Z",
+        "homeTeamId": "3612",
+        "awayTeamId": "4692",
+        "homeTeam": "בית\"ר י-ם",
+        "awayTeam": "בני יהודה",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2026-12-26T12:00:00.000Z",
+        "hasTime": true,
+        "venue": "ירושלים בית וגן 3",
         "round": 18
       },
       {

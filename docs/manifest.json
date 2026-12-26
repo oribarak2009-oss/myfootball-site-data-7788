@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-26T13:15:41.699462+00:00",
+  "fetched_at_utc": "2026-12-26T18:54:09.746258+00:00",
   "updated": [
     {
       "key": "kids_b_sharon_25_26",
@@ -23,22 +23,6 @@
     },
     {
       "key": "kids_a_central_25_26",
-      "type": "standings"
-    },
-    {
-      "key": "kids_a_sharon_25_26",
-      "type": "results"
-    },
-    {
-      "key": "kids_a_sharon_25_26",
-      "type": "standings"
-    },
-    {
-      "key": "kids_c_central_25_26",
-      "type": "results"
-    },
-    {
-      "key": "kids_c_central_25_26",
       "type": "standings"
     },
     {

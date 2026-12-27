@@ -2154,20 +2154,6 @@
         "round": 17
       },
       {
-        "id": "s28-l101-r18-1146-vs-2479",
-        "homeTeamId": "2479",
-        "awayTeamId": "1146",
-        "homeTeam": "הפ' כפ\"ס",
-        "awayTeam": "מכבי פ\"ת",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 1,
-        "dateTime": "2026-12-26T09:00:00.000Z",
-        "hasTime": true,
-        "venue": "כפר סבא אימונים עליון",
-        "round": 18
-      },
-      {
         "id": "s28-l101-r18-2373-vs-2441",
         "homeTeamId": "2373",
         "awayTeamId": "2441",
@@ -2179,6 +2165,20 @@
         "dateTime": "2026-12-26T09:00:00.000Z",
         "hasTime": true,
         "venue": "באר שבע וסרמיל 4",
+        "round": 18
+      },
+      {
+        "id": "s28-l101-r18-1146-vs-2479",
+        "homeTeamId": "2479",
+        "awayTeamId": "1146",
+        "homeTeam": "הפ' כפ\"ס",
+        "awayTeam": "מכבי פ\"ת",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 1,
+        "dateTime": "2026-12-26T09:05:00.000Z",
+        "hasTime": true,
+        "venue": "כפר סבא אימונים עליון",
         "round": 18
       },
       {
@@ -2204,7 +2204,7 @@
         "excludeFromLeagueTable": false,
         "homeScore": 1,
         "awayScore": 1,
-        "dateTime": "2026-12-26T09:30:00.000Z",
+        "dateTime": "2026-12-26T09:35:00.000Z",
         "hasTime": true,
         "venue": "הרצליה אצטדיון טוטו",
         "round": 18

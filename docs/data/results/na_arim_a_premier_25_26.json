@@ -1706,20 +1706,6 @@
         "round": 14
       },
       {
-        "id": "s28-l726-r14-2412-vs-4865",
-        "homeTeamId": "4865",
-        "awayTeamId": "2412",
-        "homeTeam": "נוף הגליל",
-        "awayTeam": "הפועל כפ\"ס",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 3,
-        "dateTime": "2026-11-28T09:00:00.000Z",
-        "hasTime": true,
-        "venue": "נוף הגליל סינטטי חדש",
-        "round": 14
-      },
-      {
         "id": "s28-l726-r14-2068-vs-6027",
         "homeTeamId": "2068",
         "awayTeamId": "6027",
@@ -1731,6 +1717,20 @@
         "dateTime": "2026-11-28T09:00:00.000Z",
         "hasTime": true,
         "venue": "קרית שמונה סינטטי חדש",
+        "round": 14
+      },
+      {
+        "id": "s28-l726-r14-2412-vs-4865",
+        "homeTeamId": "4865",
+        "awayTeamId": "2412",
+        "homeTeam": "נוף הגליל",
+        "awayTeam": "הפועל כפ\"ס",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 3,
+        "dateTime": "2026-11-28T09:00:00.000Z",
+        "hasTime": true,
+        "venue": "נוף הגליל סינטטי חדש",
         "round": 14
       },
       {
@@ -2028,20 +2028,6 @@
         "round": 16
       },
       {
-        "id": "s28-l726-r17-4020-vs-4865",
-        "homeTeamId": "4020",
-        "awayTeamId": "4865",
-        "homeTeam": "בני סכנין",
-        "awayTeam": "נוף הגליל",
-        "excludeFromLeagueTable": false,
-        "homeScore": 2,
-        "awayScore": 0,
-        "dateTime": "2026-12-19T08:00:00.000Z",
-        "hasTime": true,
-        "venue": "סכנין אימונים",
-        "round": 17
-      },
-      {
         "id": "s28-l726-r17-1200-vs-4698",
         "homeTeamId": "4698",
         "awayTeamId": "1200",
@@ -2053,6 +2039,20 @@
         "dateTime": "2026-12-19T08:00:00.000Z",
         "hasTime": true,
         "venue": "תל אביב שכונת התקוה סינטטי 2",
+        "round": 17
+      },
+      {
+        "id": "s28-l726-r17-4020-vs-4865",
+        "homeTeamId": "4020",
+        "awayTeamId": "4865",
+        "homeTeam": "בני סכנין",
+        "awayTeam": "נוף הגליל",
+        "excludeFromLeagueTable": false,
+        "homeScore": 2,
+        "awayScore": 0,
+        "dateTime": "2026-12-19T08:00:00.000Z",
+        "hasTime": true,
+        "venue": "סכנין אימונים",
         "round": 17
       },
       {
@@ -2280,6 +2280,21 @@
         "round": 18
       },
       {
+        "id": "s28-l726-r19-4865-vs-6027",
+        "estimatedEndTime": "2027-01-02T11:10:00.000Z",
+        "homeTeamId": "6027",
+        "awayTeamId": "4865",
+        "homeTeam": "הפועל י-ם",
+        "awayTeam": "נוף הגליל",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2027-01-02T09:30:00.000Z",
+        "hasTime": true,
+        "venue": "אבו גוש",
+        "round": 19
+      },
+      {
         "id": "s28-l726-r19-2412-vs-4698",
         "homeTeamId": "4698",
         "awayTeamId": "2412",
@@ -2337,6 +2352,7 @@
       },
       {
         "id": "s28-l726-r19-2068-vs-2358",
+        "estimatedEndTime": "2027-01-02T11:40:00.000Z",
         "homeTeamId": "2358",
         "awayTeamId": "2068",
         "homeTeam": "הפועל פ\"ת",
@@ -2345,22 +2361,8 @@
         "homeScore": null,
         "awayScore": null,
         "dateTime": "2027-01-02T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 19
-      },
-      {
-        "id": "s28-l726-r19-4865-vs-6027",
-        "homeTeamId": "6027",
-        "awayTeamId": "4865",
-        "homeTeam": "הפועל י-ם",
-        "awayTeam": "נוף הגליל",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2027-01-02T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "hasTime": true,
+        "venue": "פתח תקוה סירקין אימונים 2 (סינטטי)",
         "round": 19
       },
       {

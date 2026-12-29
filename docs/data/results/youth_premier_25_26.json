@@ -2294,20 +2294,6 @@
         "round": 19
       },
       {
-        "id": "s28-l101-r19-1131-vs-1199",
-        "homeTeamId": "1131",
-        "awayTeamId": "1199",
-        "homeTeam": "מכבי חיפה",
-        "awayTeam": "מ.ס. אשדוד",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2027-01-09T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 19
-      },
-      {
         "id": "s28-l101-r19-1143-vs-6222",
         "homeTeamId": "6222",
         "awayTeamId": "1143",
@@ -2392,7 +2378,23 @@
         "round": 19
       },
       {
+        "id": "s28-l101-r19-1131-vs-1199",
+        "estimatedEndTime": "2027-01-09T16:25:00.000Z",
+        "homeTeamId": "1131",
+        "awayTeamId": "1199",
+        "homeTeam": "מכבי חיפה",
+        "awayTeam": "מ.ס. אשדוד",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2027-01-09T14:40:00.000Z",
+        "hasTime": true,
+        "venue": "חיפה קצף תחתון",
+        "round": 19
+      },
+      {
         "id": "s28-l101-r19-2367-vs-3612",
+        "estimatedEndTime": "2027-01-09T16:30:00.000Z",
         "homeTeamId": "2367",
         "awayTeamId": "3612",
         "homeTeam": "הפועל ת\"א",
@@ -2400,9 +2402,9 @@
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,
-        "dateTime": "2027-01-09T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "dateTime": "2027-01-09T14:45:00.000Z",
+        "hasTime": true,
+        "venue": "בת ים אצטדיון טוטו",
         "round": 19
       }
     ]

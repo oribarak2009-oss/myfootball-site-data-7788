@@ -740,20 +740,6 @@
         "round": 5
       },
       {
-        "id": "s28-l156-r5-1538-vs-2039",
-        "homeTeamId": "2039",
-        "awayTeamId": "1538",
-        "homeTeam": "הפ' מרמורק",
-        "awayTeam": "מכבי ת\"א",
-        "excludeFromLeagueTable": false,
-        "homeScore": 1,
-        "awayScore": 5,
-        "dateTime": "2026-11-28T17:35:00.000Z",
-        "hasTime": true,
-        "venue": "רחובות המדע סינטטי",
-        "round": 5
-      },
-      {
         "id": "s28-l156-r5-2392-vs-5232",
         "homeTeamId": "5232",
         "awayTeamId": "2392",
@@ -765,6 +751,20 @@
         "dateTime": "2026-11-28T17:35:00.000Z",
         "hasTime": true,
         "venue": "נס ציונה אימונים סינטטי חדש",
+        "round": 5
+      },
+      {
+        "id": "s28-l156-r5-1538-vs-2039",
+        "homeTeamId": "2039",
+        "awayTeamId": "1538",
+        "homeTeam": "הפ' מרמורק",
+        "awayTeam": "מכבי ת\"א",
+        "excludeFromLeagueTable": false,
+        "homeScore": 1,
+        "awayScore": 5,
+        "dateTime": "2026-11-28T17:35:00.000Z",
+        "hasTime": true,
+        "venue": "רחובות המדע סינטטי",
         "round": 5
       },
       {
@@ -1202,6 +1202,21 @@
         "round": 8
       },
       {
+        "id": "s28-l156-r9-1873-vs-2796",
+        "estimatedEndTime": "2027-01-01T13:05:00.000Z",
+        "homeTeamId": "1873",
+        "awayTeamId": "2796",
+        "homeTeam": "מכבי ב\"ש צפון",
+        "awayTeam": "הפועל פ\"ת",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2027-01-01T11:30:00.000Z",
+        "hasTime": true,
+        "venue": "באר שבע טאובל",
+        "round": 9
+      },
+      {
         "id": "s28-l156-r9-1948-vs-5232",
         "homeTeamId": "1948",
         "awayTeamId": "5232",
@@ -1235,20 +1250,6 @@
         "awayTeamId": "3203",
         "homeTeam": "מכבי נתניה",
         "awayTeam": "מכבי אשקלון",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2027-01-09T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 9
-      },
-      {
-        "id": "s28-l156-r9-1873-vs-2796",
-        "homeTeamId": "1873",
-        "awayTeamId": "2796",
-        "homeTeam": "מכבי ב\"ש צפון",
-        "awayTeam": "הפועל פ\"ת",
         "excludeFromLeagueTable": false,
         "homeScore": null,
         "awayScore": null,

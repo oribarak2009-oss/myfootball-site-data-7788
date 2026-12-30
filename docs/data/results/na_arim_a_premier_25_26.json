@@ -2339,20 +2339,6 @@
         "round": 19
       },
       {
-        "id": "s28-l726-r19-1598-vs-1752",
-        "homeTeamId": "1752",
-        "awayTeamId": "1598",
-        "homeTeam": "מכבי נתניה",
-        "awayTeam": "מכבי פ\"ת",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2027-01-02T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
-        "round": 19
-      },
-      {
         "id": "s28-l726-r19-2068-vs-2358",
         "estimatedEndTime": "2027-01-02T11:40:00.000Z",
         "homeTeamId": "2358",
@@ -2410,6 +2396,21 @@
         "dateTime": "2027-01-03T15:30:00.000Z",
         "hasTime": true,
         "venue": "ירושלים בית וגן 1 תחתון",
+        "round": 19
+      },
+      {
+        "id": "s28-l726-r19-1598-vs-1752",
+        "estimatedEndTime": "2027-01-05T16:40:00.000Z",
+        "homeTeamId": "1752",
+        "awayTeamId": "1598",
+        "homeTeam": "מכבי נתניה",
+        "awayTeam": "מכבי פ\"ת",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2027-01-05T15:00:00.000Z",
+        "hasTime": true,
+        "venue": "נתניה שפירא",
         "round": 19
       }
     ]

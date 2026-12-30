@@ -1,6 +1,14 @@
 {
-  "fetched_at_utc": "2026-12-30T17:41:52.025819+00:00",
+  "fetched_at_utc": "2026-12-30T23:40:28.579415+00:00",
   "updated": [
+    {
+      "key": "kids_b_central_25_26",
+      "type": "results"
+    },
+    {
+      "key": "kids_b_central_25_26",
+      "type": "standings"
+    },
     {
       "key": "na_arim_c_premier_25_26",
       "type": "results"

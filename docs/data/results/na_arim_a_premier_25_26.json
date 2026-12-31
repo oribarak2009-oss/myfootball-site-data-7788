@@ -1804,20 +1804,6 @@
         "round": 15
       },
       {
-        "id": "s28-l726-r15-1752-vs-2358",
-        "homeTeamId": "1752",
-        "awayTeamId": "2358",
-        "homeTeam": "מכבי נתניה",
-        "awayTeam": "הפועל פ\"ת",
-        "excludeFromLeagueTable": false,
-        "homeScore": 3,
-        "awayScore": 2,
-        "dateTime": "2026-12-01T15:00:00.000Z",
-        "hasTime": true,
-        "venue": "נתניה שפירא",
-        "round": 15
-      },
-      {
         "id": "s28-l726-r15-1598-vs-6027",
         "homeTeamId": "6027",
         "awayTeamId": "1598",
@@ -1832,17 +1818,17 @@
         "round": 15
       },
       {
-        "id": "s28-l726-r15-2234-vs-2412",
-        "homeTeamId": "2412",
-        "awayTeamId": "2234",
-        "homeTeam": "הפועל כפ\"ס",
-        "awayTeam": "הפועל רעננה",
+        "id": "s28-l726-r15-1752-vs-2358",
+        "homeTeamId": "1752",
+        "awayTeamId": "2358",
+        "homeTeam": "מכבי נתניה",
+        "awayTeam": "הפועל פ\"ת",
         "excludeFromLeagueTable": false,
-        "homeScore": 0,
-        "awayScore": 0,
-        "dateTime": "2026-12-01T16:45:00.000Z",
+        "homeScore": 3,
+        "awayScore": 2,
+        "dateTime": "2026-12-01T15:00:00.000Z",
         "hasTime": true,
-        "venue": "כפר סבא אימונים תחתון (סינטטי)",
+        "venue": "נתניה שפירא",
         "round": 15
       },
       {
@@ -1857,6 +1843,20 @@
         "dateTime": "2026-12-01T16:45:00.000Z",
         "hasTime": true,
         "venue": "תל אביב שכונת התקוה סינטטי 2",
+        "round": 15
+      },
+      {
+        "id": "s28-l726-r15-2234-vs-2412",
+        "homeTeamId": "2412",
+        "awayTeamId": "2234",
+        "homeTeam": "הפועל כפ\"ס",
+        "awayTeam": "הפועל רעננה",
+        "excludeFromLeagueTable": false,
+        "homeScore": 0,
+        "awayScore": 0,
+        "dateTime": "2026-12-01T16:45:00.000Z",
+        "hasTime": true,
+        "venue": "כפר סבא אימונים תחתון (סינטטי)",
         "round": 15
       },
       {
@@ -2295,6 +2295,21 @@
         "round": 19
       },
       {
+        "id": "s28-l726-r19-2412-vs-4698",
+        "estimatedEndTime": "2027-01-02T09:40:00.000Z",
+        "homeTeamId": "4698",
+        "awayTeamId": "2412",
+        "homeTeam": "בני יהודה",
+        "awayTeam": "הפועל כפ\"ס",
+        "excludeFromLeagueTable": false,
+        "homeScore": null,
+        "awayScore": null,
+        "dateTime": "2027-01-02T08:00:00.000Z",
+        "hasTime": true,
+        "venue": "תל אביב שכונת התקוה סינטטי 2",
+        "round": 19
+      },
+      {
         "id": "s28-l726-r19-4865-vs-6027",
         "estimatedEndTime": "2027-01-02T11:10:00.000Z",
         "homeTeamId": "6027",
@@ -2307,20 +2322,6 @@
         "dateTime": "2027-01-02T09:30:00.000Z",
         "hasTime": true,
         "venue": "אבו גוש",
-        "round": 19
-      },
-      {
-        "id": "s28-l726-r19-2412-vs-4698",
-        "homeTeamId": "4698",
-        "awayTeamId": "2412",
-        "homeTeam": "בני יהודה",
-        "awayTeam": "הפועל כפ\"ס",
-        "excludeFromLeagueTable": false,
-        "homeScore": null,
-        "awayScore": null,
-        "dateTime": "2027-01-02T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
         "round": 19
       },
       {

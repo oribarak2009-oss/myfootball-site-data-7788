@@ -2295,6 +2295,7 @@
       },
       {
         "id": "s28-l773-r19-1202-vs-3602",
+        "estimatedEndTime": "2027-01-09T11:30:00.000Z",
         "homeTeamId": "3602",
         "awayTeamId": "1202",
         "homeTeam": "בית\"ר י-ם",
@@ -2303,8 +2304,8 @@
         "homeScore": null,
         "awayScore": null,
         "dateTime": "2027-01-09T10:00:00.000Z",
-        "hasTime": false,
-        "venue": null,
+        "hasTime": true,
+        "venue": "ירושלים בית וגן 1 תחתון",
         "round": 19
       },
       {
